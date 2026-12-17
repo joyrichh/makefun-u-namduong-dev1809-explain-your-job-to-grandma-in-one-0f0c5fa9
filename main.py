@@ -14,7 +14,7 @@ counting other people's shopping (the field's most worn angle)."""
 import os
 from pathlib import Path
 
-GATE_MAX_CHARS = 200
+GATE_MAX_CHARS = 200  # sealed gate: entry.txt is 1-200 UTF-8 chars
 LINE = "Grandma, I'm a prompt engineer: I ask a very smart robot nicely, it answers confidently wrong, and I ask again slower."
 
 
